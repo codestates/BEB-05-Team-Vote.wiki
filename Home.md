@@ -342,7 +342,8 @@ Body
 응답은 다음과 같습니다.
 
 1) 강의 등록에 성공하면 상태코드 201과 "post Lecture success" 메시지로 응답합니다.
-2)
+
+2) 강의 등록에 실패하면 상태코드 500과 "Server Error" 메시지로 응답합니다.
 
 ### 12. 강의 목록 가져오기
 
@@ -351,6 +352,31 @@ Body
 GET /lecture
 
 **Response**
+
+응답은 다음과 같습니다.
+
+```
+[
+    {
+        "user_address": "test_address",
+        "lecture_title": "typescript 1",
+        "lecture_image": "no image",
+        "lecture_price": 5
+    },
+    {
+        "user_address": "test_address",
+        "lecture_title": "javascript intermediate",
+        "lecture_image": "no image",
+        "lecture_price": 2
+    },
+    {
+        "user_address": "test_address",
+        "lecture_title": "javascript basic",
+        "lecture_image": "no image",
+        "lecture_price": 1
+    }
+]
+```
 
 ### 13. 강의 상세 정보 가져오기
 
@@ -368,6 +394,24 @@ Parameter
 ex) /lecture?user_address=0x...&lecture_title=javascript
 
 **Response**
+
+응답은 다음과 같습니다.
+
+```
+{
+    "lecture_id": 1,
+    "user_address": "test_address",
+    "lecture_title": "javascript basic",
+    "lecture_summary": "learn javascript",
+    "lecture_introduction": "javascript is good",
+    "instructor_introduction": "good at javascript",
+    "lecture_url": "https://youtu.be/KF6t61yuPCY",
+    "lecture_image": "no image",
+    "lecture_price": 1,
+    "created_at": "2022-09-07T05:31:07.822Z",
+    "updated_at": "2022-09-07T05:31:07.824Z"
+}
+```
 
 ### 14. 유저 수강 신청
 
