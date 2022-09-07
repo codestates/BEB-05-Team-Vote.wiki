@@ -378,7 +378,56 @@ GET /lecture
 ]
 ```
 
-### 13. 강의 상세 정보 가져오기
+### 13. 강의 목록 최신 순으로 원하는 개수만큼 가져오기
+
+**Request**
+
+GET /lecture/limit
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|limit|숫자|원하는 강의 개수|필수|
+
+ex)/lecture/limit?limit=2
+
+**Response**
+
+응답은 다음과 같습니다.
+
+```
+[
+    {
+        "lecture_id": 5,
+        "user_address": "test_address",
+        "lecture_title": "typescript 2",
+        "lecture_summary": "learn typescript",
+        "lecture_introduction": "typescript is so good",
+        "instructor_introduction": "good at typescript",
+        "lecture_url": "https://youtu.be/5oGAkQsGWkc",
+        "lecture_image": "no image",
+        "lecture_price": 5,
+        "created_at": "2022-09-07T13:09:07.195Z",
+        "updated_at": "2022-09-07T13:09:07.196Z"
+    },
+    {
+        "lecture_id": 3,
+        "user_address": "test_address",
+        "lecture_title": "typescript 1",
+        "lecture_summary": "learn typescript",
+        "lecture_introduction": "typescript is so good",
+        "instructor_introduction": "good at typescript",
+        "lecture_url": "https://youtu.be/5oGAkQsGWkc",
+        "lecture_image": "no image",
+        "lecture_price": 5,
+        "created_at": "2022-09-07T07:26:28.544Z",
+        "updated_at": "2022-09-07T07:26:28.545Z"
+    }
+]
+```
+
+### 14. 강의 상세 정보 가져오기
 
 **Request**
 
@@ -413,7 +462,7 @@ ex) /lecture?user_address=0x...&lecture_title=javascript
 }
 ```
 
-### 14. 유저 수강 신청
+### 15. 유저 수강 신청
 
 **Request**
 
