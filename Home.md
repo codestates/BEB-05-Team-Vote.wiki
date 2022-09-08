@@ -18,7 +18,23 @@ Body
 응답은 다음과 같습니다.
 
 1) 새로운 지갑 주소, 네트워크 정보로 연결했을 경우
-상태코드 201과 "Signup has succeeded" 메시지로 응답합니다.
+
+```
+{
+    "data": [
+        {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "test_address",
+            "user_introduction": "",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T16:29:03.970Z"
+        }
+    ],
+    "message": "로그인에 성공하였습니다."
+}
+```
 
 2) 등록된 지갑 주소, 네트워크 정보로 연결했을 경우
 
