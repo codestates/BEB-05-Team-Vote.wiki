@@ -82,7 +82,6 @@ Body
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_address|문자열|유저의 지갑 주소|필수|
-|user_network|문자열|유저의 네트워크 정보|필수|
 |user_nickname|문자열|유저의 닉네임|필수|
 |user_introduction|문자열|유저의 자기소개|필수|
 
@@ -100,7 +99,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |article_content|문자열|게시글 내용|필수|
 
 **Response**
@@ -128,40 +127,40 @@ GET /aritcle/like
 ```
 [
     {
-        "article_id": 10,
-        "article_content": "테스트 게시글",
-        "comment_count": 0,
-        "like_count": 0,
-        "user_address": "test_address",
-        "created_at": "2022-09-07T06:59:52.638Z",
-        "updated_at": "2022-09-07T06:59:52.639Z"
-    },
-    {
-        "article_id": 9,
-        "article_content": "blockchain engineer",
-        "comment_count": 0,
-        "like_count": 0,
-        "user_address": "test2_address",
-        "created_at": "2022-09-06T12:16:18.580Z",
-        "updated_at": "2022-09-06T12:16:18.581Z"
-    },
-    {
-        "article_id": 8,
-        "article_content": "hello world",
+        "article_id": 3,
+        "article_content": "vote",
         "comment_count": 3,
         "like_count": 0,
-        "user_address": "test2_address",
-        "created_at": "2022-09-06T12:16:06.351Z",
-        "updated_at": "2022-09-06T12:21:34.605Z"
+        "user_id": 5,
+        "created_at": "2022-09-08T16:54:51.700Z",
+        "updated_at": "2022-09-08T18:03:29.412Z",
+        "user": {
+            "user_id": 5,
+            "user_address": "test_address",
+            "user_network": "testnet111",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:30:43.527Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
-        "article_id": 7,
-        "article_content": "test article",
+        "article_id": 2,
+        "article_content": "test world",
         "comment_count": 0,
         "like_count": 0,
-        "user_address": "test_address",
-        "created_at": "2022-09-06T12:15:51.800Z",
-        "updated_at": "2022-09-06T12:15:51.801Z"
+        "user_id": 4,
+        "created_at": "2022-09-08T16:54:37.780Z",
+        "updated_at": "2022-09-08T16:54:37.781Z",
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
 ]
 ```
@@ -171,40 +170,40 @@ GET /aritcle/like
 ```
 [
     {
-        "article_id": 8,
-        "article_content": "hello world",
-        "comment_count": 3,
-        "like_count": 2,
-        "user_address": "test2_address",
-        "created_at": "2022-09-06T12:16:06.351Z",
-        "updated_at": "2022-09-07T07:05:30.263Z"
+        "article_id": 2,
+        "article_content": "test world",
+        "comment_count": 0,
+        "like_count": 1,
+        "user_id": 4,
+        "created_at": "2022-09-08T16:54:37.780Z",
+        "updated_at": "2022-09-08T23:30:19.985Z",
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
         "article_id": 3,
-        "article_content": "codestates is good",
-        "comment_count": 2,
-        "like_count": 1,
-        "user_address": "test2_address",
-        "created_at": "2022-09-06T08:39:27.318Z",
-        "updated_at": "2022-09-06T12:04:31.702Z"
-    },
-    {
-        "article_id": 10,
-        "article_content": "테스트 게시글",
-        "comment_count": 0,
+        "article_content": "vote",
+        "comment_count": 3,
         "like_count": 0,
-        "user_address": "test_address",
-        "created_at": "2022-09-07T06:59:52.638Z",
-        "updated_at": "2022-09-07T06:59:52.639Z"
-    },
-    {
-        "article_id": 9,
-        "article_content": "blockchain engineer",
-        "comment_count": 0,
-        "like_count": 0,
-        "user_address": "test2_address",
-        "created_at": "2022-09-06T12:16:18.580Z",
-        "updated_at": "2022-09-06T12:16:18.581Z"
+        "user_id": 5,
+        "created_at": "2022-09-08T16:54:51.700Z",
+        "updated_at": "2022-09-08T18:03:29.412Z",
+        "user": {
+            "user_id": 5,
+            "user_address": "test_address",
+            "user_network": "testnet111",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:30:43.527Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
 ]
 ```
@@ -219,7 +218,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |article_id|숫자|게시글 id|필수|
 |article_content|문자열|게시글 내용|필수|
 
@@ -243,7 +242,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |article_id|숫자|게시글 id|필수|
 
 **Response**
@@ -266,7 +265,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |article_id|숫자|게시글 id|필수|
 |comment_content|문자열|게시글 내용|필수|
 
@@ -299,36 +298,55 @@ ex) /comment?article_id=1
 ```
 [
     {
-        "id": 7,
-        "user_address": "test_address",
-        "article_id": 8,
-        "comment_content": "wow",
-        "created_at": "2022-09-07T07:13:38.205Z",
-        "updated_at": "2022-09-07T07:13:38.206Z"
+        "id": 3,
+        "user_id": 7,
+        "article_id": 3,
+        "comment_content": "vote3",
+        "created_at": "2022-09-08T17:59:46.642Z",
+        "updated_at": "2022-09-08T17:59:46.643Z",
+        "user": {
+            "user_id": 7,
+            "user_address": "test_address1",
+            "user_network": "testnet1114243",
+            "user_nickname": "testbot",
+            "user_introduction": "hi",
+            "created_at": "2022-09-08T16:40:59.533Z",
+            "updated_at": "2022-09-08T23:24:40.338Z"
+        }
     },
     {
-        "id": 6,
-        "user_address": "test_address",
-        "article_id": 8,
-        "comment_content": "nice to meet you",
-        "created_at": "2022-09-06T12:19:19.346Z",
-        "updated_at": "2022-09-06T12:19:19.347Z"
+        "id": 2,
+        "user_id": 5,
+        "article_id": 3,
+        "comment_content": "vote2",
+        "created_at": "2022-09-08T17:59:33.214Z",
+        "updated_at": "2022-09-08T17:59:33.215Z",
+        "user": {
+            "user_id": 5,
+            "user_address": "test_address",
+            "user_network": "testnet111",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:30:43.527Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
-        "id": 5,
-        "user_address": "test2_address",
-        "article_id": 8,
-        "comment_content": "hi",
-        "created_at": "2022-09-06T12:18:37.529Z",
-        "updated_at": "2022-09-06T12:18:37.530Z"
-    },
-    {
-        "id": 4,
-        "user_address": "test_address",
-        "article_id": 8,
-        "comment_content": "hello",
-        "created_at": "2022-09-06T12:18:21.386Z",
-        "updated_at": "2022-09-06T12:18:21.386Z"
+        "id": 1,
+        "user_id": 4,
+        "article_id": 3,
+        "comment_content": "vote1",
+        "created_at": "2022-09-08T17:59:18.234Z",
+        "updated_at": "2022-09-08T17:59:18.234Z",
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     }
 ]
 ```
@@ -343,7 +361,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |article_id|숫자|게시글 id|필수|
 
 **Response**
@@ -366,7 +384,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |lecture_title|문자열|강의 제목|필수|
 |lecture_summary|문자열|강의 요약|필수|
 |lecture_introduction|문자열|강의 소개|필수|
@@ -396,22 +414,49 @@ GET /lecture
 ```
 [
     {
-        "user_address": "test_address",
-        "lecture_title": "typescript 1",
+        "user_id": 5,
+        "lecture_title": "solidity",
         "lecture_image": "no image",
-        "lecture_price": 5
+        "lecture_price": 3,
+        "user": {
+            "user_id": 5,
+            "user_address": "test_address",
+            "user_network": "testnet111",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:30:43.527Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
-        "user_address": "test_address",
-        "lecture_title": "javascript intermediate",
+        "user_id": 4,
+        "lecture_title": "javascript2",
         "lecture_image": "no image",
-        "lecture_price": 2
+        "lecture_price": 3,
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
-        "user_address": "test_address",
-        "lecture_title": "javascript basic",
+        "user_id": 4,
+        "lecture_title": "javascript",
         "lecture_image": "no image",
-        "lecture_price": 1
+        "lecture_price": 3,
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     }
 ]
 ```
@@ -437,30 +482,48 @@ ex)/lecture/limit?limit=2
 ```
 [
     {
-        "lecture_id": 5,
-        "user_address": "test_address",
-        "lecture_title": "typescript 2",
-        "lecture_summary": "learn typescript",
-        "lecture_introduction": "typescript is so good",
-        "instructor_introduction": "good at typescript",
-        "lecture_url": "https://youtu.be/5oGAkQsGWkc",
+        "lecture_id": 3,
+        "user_id": 5,
+        "lecture_title": "solidity",
+        "lecture_summary": "learn solidity",
+        "lecture_introduction": "learning solidity",
+        "instructor_introduction": "good at solidity",
+        "lecture_url": "https://www.youtube.com/watch?v=4_WLS9Lj6n4&t=1s",
         "lecture_image": "no image",
-        "lecture_price": 5,
-        "created_at": "2022-09-07T13:09:07.195Z",
-        "updated_at": "2022-09-07T13:09:07.196Z"
+        "lecture_price": 3,
+        "created_at": "2022-09-08T18:12:59.680Z",
+        "updated_at": "2022-09-08T18:12:59.680Z",
+        "user": {
+            "user_id": 5,
+            "user_address": "test_address",
+            "user_network": "testnet111",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:30:43.527Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     },
     {
-        "lecture_id": 3,
-        "user_address": "test_address",
-        "lecture_title": "typescript 1",
-        "lecture_summary": "learn typescript",
-        "lecture_introduction": "typescript is so good",
-        "instructor_introduction": "good at typescript",
-        "lecture_url": "https://youtu.be/5oGAkQsGWkc",
+        "lecture_id": 2,
+        "user_id": 4,
+        "lecture_title": "javascript2",
+        "lecture_summary": "learn javascript",
+        "lecture_introduction": "learning javascript",
+        "instructor_introduction": "good at javascript",
+        "lecture_url": "https://www.youtube.com/watch?v=4_WLS9Lj6n4&t=1s",
         "lecture_image": "no image",
-        "lecture_price": 5,
-        "created_at": "2022-09-07T07:26:28.544Z",
-        "updated_at": "2022-09-07T07:26:28.545Z"
+        "lecture_price": 3,
+        "created_at": "2022-09-08T18:12:31.452Z",
+        "updated_at": "2022-09-08T18:12:31.453Z",
+        "user": {
+            "user_id": 4,
+            "user_address": "test_address",
+            "user_network": "testnet",
+            "user_nickname": "havruta",
+            "user_introduction": "dao",
+            "created_at": "2022-09-08T16:29:03.969Z",
+            "updated_at": "2022-09-08T23:25:10.805Z"
+        }
     }
 ]
 ```
@@ -475,10 +538,9 @@ Parameter
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
 |lecture_title|문자열|강의 제목|필수|
 
-ex) /lecture?user_address=0x...&lecture_title=javascript
+ex) /lecture?lecture_title=javascript
 
 **Response**
 
@@ -487,16 +549,16 @@ ex) /lecture?user_address=0x...&lecture_title=javascript
 ```
 {
     "lecture_id": 1,
-    "user_address": "test_address",
-    "lecture_title": "javascript basic",
+    "user_id": 4,
+    "lecture_title": "javascript",
     "lecture_summary": "learn javascript",
-    "lecture_introduction": "javascript is good",
+    "lecture_introduction": "learning javascript",
     "instructor_introduction": "good at javascript",
-    "lecture_url": "https://youtu.be/KF6t61yuPCY",
+    "lecture_url": "https://www.youtube.com/watch?v=4_WLS9Lj6n4&t=1s",
     "lecture_image": "no image",
-    "lecture_price": 1,
-    "created_at": "2022-09-07T05:31:07.822Z",
-    "updated_at": "2022-09-07T05:31:07.824Z"
+    "lecture_price": 3,
+    "created_at": "2022-09-08T18:12:08.852Z",
+    "updated_at": "2022-09-08T18:12:08.853Z"
 }
 ```
 
@@ -510,7 +572,7 @@ Body
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |lecture_title|문자열|강의 제목|필수|
 
 **Response**
@@ -529,7 +591,7 @@ Parameter
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|user_address|문자열|유저의 지갑 주소|필수|
+|user_id|숫자|User 테이블 user_id|필수|
 |lecture_title|문자열|강의 제목|필수|
 
 ex)/userlecture?user_address=test_address&lecture_title=typescript 1
@@ -543,11 +605,11 @@ ex)/userlecture?user_address=test_address&lecture_title=typescript 1
 ```
 [
     {
-        "id": 2,
-        "user_address": "test_address",
-        "lecture_title": "typescript 1",
-        "created_at": "2022-09-08T05:03:19.407Z",
-        "updated_at": "2022-09-08T05:03:19.408Z"
+        "id": 1,
+        "user_id": 6,
+        "lecture_title": "javascript",
+        "created_at": "2022-09-08T18:23:35.222Z",
+        "updated_at": "2022-09-08T18:23:35.223Z"
     }
 ]
 ```
