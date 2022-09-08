@@ -2,11 +2,11 @@
 
 ## <API 명세서>
 
-### 1. 지갑 연결하기
+### 1. 로그인
 
 **Request**
 
-POST /connectwallet
+POST /user/login
 
 Body
 
@@ -17,9 +17,29 @@ Body
 
 **Response**
 
-User 테이블에 지갑 주소와 네트워크 정보가 없다면 새로 추가
-user_nickname은 초기값으로 user_address로 설정
-세션에 지갑 주소 저장 > 로그인 상태 유지
+응답은 다음과 같습니다.
+
+1) 새로운 지갑 주소, 네트워크 정보로 연결했을 경우
+상태코드 201과 "Signup has succeeded" 메시지로 응답합니다.
+
+2) 등록된 지갑 주소, 네트워크 정보로 연결했을 경우
+
+```
+{
+    "data": [
+        {
+            "id": 5,
+            "user_address": "test_address22344",
+            "user_network": "testnet",
+            "user_nickname": "test_address22344",
+            "user_introduction": "",
+            "created_at": "2022-09-08T09:21:02.201Z",
+            "updated_at": "2022-09-08T09:21:02.202Z"
+        }
+    ],
+    "message": "로그인에 성공하였습니다."
+}
+```
 
 ### 2. 로그아웃
 
@@ -29,13 +49,19 @@ POST /logout
 
 **Response**
 
-세션 정보 삭제
+응답은 다음과 같습니다.
+
+1) session에 저장된 정보가 없을 때
+상태코드 400과 "not authorized" 메시지로 응답합니다.
+
+2) session에 저장된 정보가 있을 때
+상태코드 200과 "로그아웃" 메시지로 응답합니다.
 
 ### 3. 프로필 수정하기
 
 **Request**
 
-POST /editprofile
+PUT /profile
 
 Body
 
@@ -48,9 +74,7 @@ Body
 
 **Response**
 
-User 테이블에서 해당 nickname이 중복인지 확인
-User 테이블 정보 업데이트
-수정된 user 정보 응답으로 다시 보내주기
+상태코드 201과 "edit profile success" 메시지로 응답합니다.
 
 ### 4. 커뮤니티 글 올리기
 
