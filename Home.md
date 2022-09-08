@@ -477,4 +477,45 @@ Body
 
 **Response**
 
-UserLecture테이블에 정보 저장
+응답은 다음과 같습니다.
+
+상태코드 201과 "post userlecture success" 메시지로 응답합니다.
+
+### 16. 유저가 강의 수강 신청했는지 데이터 불러오기
+
+**Request**
+
+GET /userlecture
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_address|문자열|유저의 지갑 주소|필수|
+|lecture_title|문자열|강의 제목|필수|
+
+ex)/userlecture?user_address=test_address&lecture_title=typescript 1
+
+**Response**
+
+응답은 다음과 같습니다.
+
+1) 수강 신청한 기록이 있을 경우
+
+```
+[
+    {
+        "id": 2,
+        "user_address": "test_address",
+        "lecture_title": "typescript 1",
+        "created_at": "2022-09-08T05:03:19.407Z",
+        "updated_at": "2022-09-08T05:03:19.408Z"
+    }
+]
+```
+
+2) 수강 신청한 기록이 없을 경우
+
+```
+[]
+```
