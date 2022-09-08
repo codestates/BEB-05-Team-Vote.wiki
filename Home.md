@@ -1,5 +1,3 @@
-## Welcome to the BEB-05-Yoons-Family wiki!
-
 ## <API 명세서>
 
 ### 1. 로그인
