@@ -540,7 +540,7 @@ Parameter
 |---------|----|-----------|---------|
 |lecture_title|문자열|강의 제목|필수|
 
-ex) /lecture?lecture_title=javascript
+ex) /lecture/detail?lecture_title=javascript
 
 **Response**
 
