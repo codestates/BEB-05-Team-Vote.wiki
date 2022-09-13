@@ -538,9 +538,9 @@ Parameter
 
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
-|lecture_title|문자열|강의 제목|필수|
+|lecture_id|숫자|강의 제목|필수|
 
-ex) /lecture/detail?lecture_title=javascript
+ex) /lecture/detail?lecture_id=1
 
 **Response**
 
@@ -573,7 +573,7 @@ Body
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_id|숫자|User 테이블 user_id|필수|
-|lecture_title|문자열|강의 제목|필수|
+|lecture_id|숫자|강의 제목|필수|
 
 **Response**
 
@@ -592,9 +592,9 @@ Parameter
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_id|숫자|User 테이블 user_id|필수|
-|lecture_title|문자열|강의 제목|필수|
+|lecture_id|숫자|강의 제목|필수|
 
-ex)/userlecture?user_address=test_address&lecture_title=typescript 1
+ex)/userlecture?user_id=10&lecture_id=2
 
 **Response**
 
@@ -605,11 +605,11 @@ ex)/userlecture?user_address=test_address&lecture_title=typescript 1
 ```
 [
     {
-        "id": 1,
-        "user_id": 6,
-        "lecture_title": "javascript",
-        "created_at": "2022-09-08T18:23:35.222Z",
-        "updated_at": "2022-09-08T18:23:35.223Z"
+        "id": 3,
+        "user_id": 10,
+        "lecture_id": 2,
+        "created_at": "2022-09-13T10:14:06.559Z",
+        "updated_at": "2022-09-13T10:14:06.560Z"
     }
 ]
 ```
