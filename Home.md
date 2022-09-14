@@ -227,7 +227,62 @@ ex) /article/select?article_id=1
 응답은 다음과 같습니다.
 
 ```
-
+[
+    {
+        "article_id": 8,
+        "article_content": "havrutaDaoss",
+        "comment_count": 2,
+        "like_count": 0,
+        "user_id": 7,
+        "created_at": "2022-09-10T00:17:46.548Z",
+        "updated_at": "2022-09-14T11:13:50.433Z",
+        "user": {
+            "user_id": 7,
+            "user_address": "test_address1",
+            "user_network": "testnet1114243",
+            "user_nickname": "testbot",
+            "user_introduction": "hi",
+            "created_at": "2022-09-08T16:40:59.533Z",
+            "updated_at": "2022-09-08T23:24:40.338Z"
+        },
+        "comments": [
+            {
+                "id": 4,
+                "user_id": 10,
+                "article_id": 8,
+                "comment_content": "hello",
+                "created_at": "2022-09-14T11:13:20.254Z",
+                "updated_at": "2022-09-14T11:13:20.256Z",
+                "user": {
+                    "user_id": 10,
+                    "user_address": "0xae88dfee2da3d2a46b2dafee0de2ee97dc8fa1b5",
+                    "user_network": "8217",
+                    "user_nickname": "띠용",
+                    "user_introduction": "",
+                    "created_at": "2022-09-09T21:50:48.017Z",
+                    "updated_at": "2022-09-14T08:12:38.177Z"
+                }
+            },
+            {
+                "id": 5,
+                "user_id": 11,
+                "article_id": 8,
+                "comment_content": "wow",
+                "created_at": "2022-09-14T11:13:48.876Z",
+                "updated_at": "2022-09-14T11:13:48.876Z",
+                "user": {
+                    "user_id": 11,
+                    "user_address": "0x8f06fe2c39bd3655027f4331c7dc6d6660b1fa68",
+                    "user_network": "8217",
+                    "user_nickname": "0x8f06fe2c39bd3655027f4331c7dc6d6660b1fa68",
+                    "user_introduction": "",
+                    "created_at": "2022-09-09T23:54:07.676Z",
+                    "updated_at": "2022-09-09T23:54:07.676Z"
+                }
+            }
+        ]
+    }
+]
 ```
 
 ### 7. 커뮤니티 글 수정하기
