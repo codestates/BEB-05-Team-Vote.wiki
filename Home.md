@@ -685,7 +685,7 @@ ex) /lecture/detail?lecture_id=1
 }
 ```
 
-### 18. 유저 수강 신청
+### 18. 유저 수강 신청하기
 
 **Request**
 
