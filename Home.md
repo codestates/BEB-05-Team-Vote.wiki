@@ -439,7 +439,7 @@ Body
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_id|숫자|User 테이블 user_id|필수|
-|comment_id|숫자|댓글 id|필수|
+|comment_id|숫자|Comment 테이블 id|필수|
 
 **Response**
 
@@ -639,7 +639,7 @@ Body
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_id|숫자|User 테이블 user_id|필수|
-|lecture_id|숫자|강의 id|필수|
+|lecture_id|숫자|Lecture 테이블 lecture_id|필수|
 
 **Response**
 
