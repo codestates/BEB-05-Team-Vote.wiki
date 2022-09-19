@@ -93,7 +93,7 @@ Body
 
 **Request**
 
-POST /aritcle
+POST /article
 
 Body
 
@@ -115,10 +115,10 @@ Body
 **Request**
 
 1) 최신 순
-GET /aritcle/recent
+GET /article/recent
 
 2) 추천 순
-GET /aritcle/like
+GET /article/like
 
 **Response**
 
@@ -212,7 +212,7 @@ GET /aritcle/like
 
 **Request**
 
-GET /aritcle/select
+GET /article/select
 
 Parameter
 
@@ -289,7 +289,7 @@ ex) /article/select?article_id=1
 
 **Request**
 
-PUT /aritcle
+PUT /article
 
 Body
 
@@ -313,7 +313,7 @@ Body
 
 **Request**
 
-DELETE /aritcle
+DELETE /article
 
 Body
 
