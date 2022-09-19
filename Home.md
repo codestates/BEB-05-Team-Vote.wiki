@@ -428,7 +428,30 @@ ex) /comment?article_id=1
 ]
 ```
 
-### 11. 커뮤니티 글 추천
+### 11. 커뮤니티 글 댓글 삭제하기
+
+**Request**
+
+Delete /comment
+
+Body
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|comment_id|숫자|댓글 id|필수|
+
+**Response**
+
+응답은 다음과 같습니다.
+
+1) 댓글 작성자가 요청을 보냈을 경우
+상태코드 201과 "delete comment success" 메시지로 응답합니다.
+
+2) 댓글 작성자가 아닌 사람이 요청을 보냈을 경우
+상태코드 403과 "you're not the author" 메시지로 응답합니다.
+
+### 12. 커뮤니티 글 추천
 
 **Request**
 
@@ -451,7 +474,7 @@ Body
 2) 해당 글에 추천을 누른 적이 있을 경우
 상태코드 201과 "delete like success" 메시지로 응답합니다.
 
-### 12. 강의 등록
+### 13. 강의 등록
 
 **Request**
 
@@ -478,7 +501,7 @@ Body
 
 2) 강의 등록에 실패하면 상태코드 500과 "Server Error" 메시지로 응답합니다.
 
-### 13. 강의 목록 가져오기
+### 14. 강의 목록 가져오기
 
 **Request**
 
@@ -538,7 +561,7 @@ GET /lecture
 ]
 ```
 
-### 14. 강의 목록 최신 순으로 원하는 개수만큼 가져오기
+### 15. 강의 목록 최신 순으로 원하는 개수만큼 가져오기
 
 **Request**
 
@@ -605,7 +628,30 @@ ex)/lecture/limit?limit=2
 ]
 ```
 
-### 15. 강의 상세 정보 가져오기
+### 16. 강의 삭제하기
+
+**Request**
+
+Delete /lecture
+
+Body
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|lecture_id|숫자|강의 id|필수|
+
+**Response**
+
+응답은 다음과 같습니다.
+
+1) 강의 업로더가 요청을 보냈을 경우
+상태코드 201과 "delete lecture success" 메시지로 응답합니다.
+
+2) 강의 업로더가 아닌 사람이 요청을 보냈을 경우
+상태코드 403과 "you're not the author" 메시지로 응답합니다.
+
+### 17. 강의 상세 정보 가져오기
 
 **Request**
 
@@ -639,7 +685,7 @@ ex) /lecture/detail?lecture_id=1
 }
 ```
 
-### 16. 유저 수강 신청
+### 18. 유저 수강 신청
 
 **Request**
 
@@ -658,7 +704,7 @@ Body
 
 상태코드 201과 "post userlecture success" 메시지로 응답합니다.
 
-### 17. 유저가 강의 수강 신청했는지 데이터 불러오기
+### 19. 유저가 강의 수강 신청했는지 데이터 불러오기
 
 **Request**
 
