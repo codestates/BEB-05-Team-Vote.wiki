@@ -87,7 +87,14 @@ Body
 
 **Response**
 
-상태코드 201과 "edit profile success" 메시지로 응답합니다.
+응답은 다음과 같습니다.
+
+```
+{
+    "user_nickname": "dao",
+    "user_introduction": "hello vote"
+}
+```
 
 ### 4. 유저 정보 불러오기
 
