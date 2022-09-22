@@ -782,3 +782,238 @@ ex)/userlecture?user_id=10&lecture_id=2
 ```
 []
 ```
+
+
+### 21 마이페이지 
+
+1. user 정보 불러오기 
+
+GET: user/userinfo
+
+Body
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|user_address|문자열|유저의 지갑 주소|필수|
+
+ex)/user/userinfo?user_id=12
+
+**Response**
+
+응답은 다음과 같습니다.
+
+[
+{
+"user_id": 11,
+"user_address": "0x8f06fe2c39bd3655027f4331c7dc6d6660b1fa68",
+"user_network": "8217",
+"user_nickname": "0x8f06fe2c39bd3655027f4331c7dc6d6660b1fa68",
+"user_introduction": "",
+"created_at": "2022-09-09T23:54:07.676Z",
+"updated_at": "2022-09-09T23:54:07.676Z"
+}
+]
+
+
+
+2. 내가 쓴 게시글 목록 최신순으로 불러오기 
+
+GET: user/userarticle
+
+Body
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|article_id|숫자|게시글 id|필수|
+|article_content|문자열|게시글 내용|필수|
+
+ex)/user/userarticle?user_id=14
+
+**Response**
+
+응답은 다음과 같습니다.
+[
+{
+"article_id": 56,
+"article_content": "되나요?",
+"comment_count": 0,
+"like_count": 0,
+"user_id": 14,
+"created_at": "2022-09-17T21:58:02.737Z",
+"updated_at": "2022-09-17T21:58:02.738Z",
+"user": {
+"user_id": 14,
+"user_address": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_network": "8217",
+"user_nickname": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_introduction": "",
+"created_at": "2022-09-13T14:37:04.594Z",
+"updated_at": "2022-09-20T13:54:16.006Z"
+}
+},
+{
+"article_id": 55,
+"article_content": "된다!!!",
+"comment_count": 2,
+"like_count": 0,
+"user_id": 14,
+"created_at": "2022-09-15T11:58:37.230Z",
+"updated_at": "2022-09-15T12:17:03.795Z",
+"user": {
+"user_id": 14,
+"user_address": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_network": "8217",
+"user_nickname": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_introduction": "",
+"created_at": "2022-09-13T14:37:04.594Z",
+"updated_at": "2022-09-20T13:54:16.006Z"
+}
+},
+]
+
+
+3. 내가 쓴 댓글 목록 최신순으로 불러오기 
+
+GET: user/usercomment
+
+Body
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|comment_content|문자열|게시글 내용|필수|
+
+ex)/user/usercomment?user_id=14
+
+**Response**
+
+응답은 다음과 같습니다.
+
+[
+{
+"id": 36,
+"user_id": 14,
+"article_id": 55,
+"comment_content": "된다!!!!!",
+"created_at": "2022-09-15T11:59:09.218Z",
+"updated_at": "2022-09-15T11:59:09.218Z",
+"user": {
+"user_id": 14,
+"user_address": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_network": "8217",
+"user_nickname": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_introduction": "",
+"created_at": "2022-09-13T14:37:04.594Z",
+"updated_at": "2022-09-20T13:54:16.006Z"
+}
+},
+{
+"id": 35,
+"user_id": 14,
+"article_id": 55,
+"comment_content": "댓글도 여전히 될까?",
+"created_at": "2022-09-15T11:59:02.454Z",
+"updated_at": "2022-09-15T11:59:02.455Z",
+"user": {
+"user_id": 14,
+"user_address": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_network": "8217",
+"user_nickname": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_introduction": "",
+"created_at": "2022-09-13T14:37:04.594Z",
+"updated_at": "2022-09-20T13:54:16.006Z"
+}
+},
+{
+"id": 34,
+"user_id": 14,
+"article_id": 35,
+"comment_content": "아 조건문 어떻게 하냐고!",
+"created_at": "2022-09-15T09:22:50.100Z",
+"updated_at": "2022-09-15T09:22:50.101Z",
+"user": {
+"user_id": 14,
+"user_address": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_network": "8217",
+"user_nickname": "0x1327570966b080467d59ca8a41245211247f8e26",
+"user_introduction": "",
+"created_at": "2022-09-13T14:37:04.594Z",
+"updated_at": "2022-09-20T13:54:16.006Z"
+}
+},
+]
+
+
+4. 내가 쓴 댓글 목록 최신순으로 불러오기 
+
+GET: user/userlecture
+
+Body
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+|lecture_url|문자열|강의 주소|필수|
+
+ex)/user/userlecture?user_id=12
+
+**Response**
+
+응답은 다음과 같습니다.
+
+[
+{
+"lecture_id": 35,
+"user_id": 12,
+"lecture_title": "eweeweeweeweeweeweeweewe",
+"lecture_summary": "eweeweeweeweeweeweeweeweeweeweewe",
+"lecture_introduction": "eweeweeweeweeweeweeweeweeweewe",
+"instructor_introduction": "eweeweeweeweeweeweeweeweeweeweeweeweeweeweeweeweeweeweeweewe",
+"lecture_url": "https://youtu.be/woXdiyezCPA",
+"lecture_image": "http://img.youtube.com/vi/woXdiyezCPA/maxresdefault.jpg",
+"lecture_price": 343,
+"created_at": "2022-09-14T07:45:19.436Z",
+"updated_at": "2022-09-14T07:45:19.437Z",
+"user": {
+"user_id": 12,
+"user_address": "0xae88dfee2da3d2a46b2dafee0de2ee97dc8fa1b5",
+"user_network": "1001",
+"user_nickname": "띠용",
+"user_introduction": "",
+"created_at": "2022-09-09T23:55:36.480Z",
+"updated_at": "2022-09-15T16:56:55.338Z"
+}
+},
+{
+"lecture_id": 34,
+"user_id": 12,
+"lecture_title": "ddddddddddddddddd",
+"lecture_summary": "ddddddddddddddddd",
+"lecture_introduction": "ddddddddddddddddddddddddddddddddddddddddddddddddddd",
+"instructor_introduction": "ddddddddddddddddddddddddddddddddddddddddddddddddddd",
+"lecture_url": "https://youtu.be/woXdiyezCPA",
+"lecture_image": "http://img.youtube.com/vi/woXdiyezCPA/maxresdefault.jpg",
+"lecture_price": 3333,
+"created_at": "2022-09-14T07:44:41.518Z",
+"updated_at": "2022-09-14T07:44:41.519Z",
+"user": {
+"user_id": 12,
+"user_address": "0xae88dfee2da3d2a46b2dafee0de2ee97dc8fa1b5",
+"user_network": "1001",
+"user_nickname": "띠용",
+"user_introduction": "",
+"created_at": "2022-09-09T23:55:36.480Z",
+"updated_at": "2022-09-15T16:56:55.338Z"
+}
+},
+]
