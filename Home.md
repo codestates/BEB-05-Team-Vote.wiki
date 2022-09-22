@@ -805,6 +805,7 @@ ex)/user/userinfo?user_id=12
 
 응답은 다음과 같습니다.
 
+```
 [
 {
 "user_id": 11,
@@ -816,7 +817,7 @@ ex)/user/userinfo?user_id=12
 "updated_at": "2022-09-09T23:54:07.676Z"
 }
 ]
-
+```
 
 
 2. 내가 쓴 게시글 목록 최신순으로 불러오기 
@@ -838,6 +839,8 @@ ex)/user/userarticle?user_id=14
 **Response**
 
 응답은 다음과 같습니다.
+
+```
 [
 {
 "article_id": 56,
@@ -876,7 +879,7 @@ ex)/user/userarticle?user_id=14
 }
 },
 ]
-
+```
 
 3. 내가 쓴 댓글 목록 최신순으로 불러오기 
 
@@ -897,6 +900,7 @@ ex)/user/usercomment?user_id=14
 
 응답은 다음과 같습니다.
 
+```
 [
 {
 "id": 36,
@@ -950,7 +954,7 @@ ex)/user/usercomment?user_id=14
 }
 },
 ]
-
+```
 
 4. 내가 쓴 댓글 목록 최신순으로 불러오기 
 
@@ -971,6 +975,7 @@ ex)/user/userlecture?user_id=12
 
 응답은 다음과 같습니다.
 
+```
 [
 {
 "lecture_id": 35,
@@ -1017,3 +1022,4 @@ ex)/user/userlecture?user_id=12
 }
 },
 ]
+```
