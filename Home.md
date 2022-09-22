@@ -710,19 +710,31 @@ ex) /lecture/detail?lecture_id=1
 응답은 다음과 같습니다.
 
 ```
-{
-    "lecture_id": 1,
-    "user_id": 4,
-    "lecture_title": "javascript",
-    "lecture_summary": "learn javascript",
-    "lecture_introduction": "learning javascript",
-    "instructor_introduction": "good at javascript",
-    "lecture_url": "https://www.youtube.com/watch?v=4_WLS9Lj6n4&t=1s",
-    "lecture_image": "no image",
-    "lecture_price": 3,
-    "created_at": "2022-09-08T18:12:08.852Z",
-    "updated_at": "2022-09-08T18:12:08.853Z"
-}
+[
+    {
+        "lecture_id": 5,
+        "user_id": 1,
+        "lecture_title": "에피소드1.5: 거래 덩어리?! 비트코인 거래의 모든것 2장",
+        "lecture_summary": "비트코인, 블록체인과 금융의 혁신 2장 👉",
+        "lecture_introduction": "비트코인, 블록체인과 금융의 혁신 2장 \n발표자료 👉https://www.slideshare.net/secret/fJa...",
+        "instructor_introduction": "noncenoncenoncenoncenoncenonce",
+        "lecture_url": "https://youtu.be/icoQ7uJTGbU",
+        "lecture_image": "http://img.youtube.com/vi/icoQ7uJTGbU/maxresdefault.jpg",
+        "lecture_price": 10,
+        "created_at": "2022-09-19T06:21:18.184Z",
+        "updated_at": "2022-09-19T06:21:18.184Z",
+        "user": {
+            "user_id": 1,
+            "user_address": "0xae88dfee2da3d2a46b2dafee0de2ee97dc8fa1b5",
+            "user_network": "1001",
+            "user_nickname": "문제",
+            "user_introduction": "",
+            "user_point": 5,
+            "created_at": "2022-09-15T17:05:38.458Z",
+            "updated_at": "2022-09-22T19:02:26.976Z"
+        }
+    }
+]
 ```
 
 ### 19. 유저 수강 신청하기
