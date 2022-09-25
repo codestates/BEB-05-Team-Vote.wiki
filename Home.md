@@ -1035,3 +1035,26 @@ ex)/user/userlecture?user_id=12
 },
 ]
 ```
+
+### 22. nft 민팅
+
+**Request**
+
+POST /nft
+
+Body
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|recipient|문자열|nft 받을 계정 주소|필수|
+|nft_price|숫자|nft 가격|필수|
+
+**Response**
+
+응답은 다음과 같습니다.
+
+1) 토큰 잔액이 충분해서 nft 민팅에 성공했을 경우
+상태코드 201과 "mint nft success" 메시지로 응답합니다.
+
+2) 토큰 잔액이 부족할 경우
+상태코드 403과 "insufficient token balance" 메시지로 응답합니다.
