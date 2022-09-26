@@ -1025,3 +1025,25 @@ ex) /user/userclass?user_id=9
     }
 ]
 ```
+
+### 26. 유저의 nft balance 조회하기
+
+**Request**
+
+GET /nft
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_address|문자열|유저의 지갑 주소|필수|
+
+ex) /nft?user_address=0x...
+
+**Response**
+
+응답은 다음과 같습니다.
+
+```
+16
+```
