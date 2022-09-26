@@ -968,7 +968,7 @@ ex)/user/usercomment?user_id=14
 ]
 ```
 
-4. 내가 쓴 댓글 목록 최신순으로 불러오기 
+4. 내가 신청한 강의목록 불러오기 
 
 GET: user/userlecture
 
@@ -979,7 +979,9 @@ Parameter
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |user_id|숫자|User 테이블 user_id|필수|
+|lecture_id|숫자|강의 제목|필수|
 |lecture_url|문자열|강의 주소|필수|
+
 
 ex)/user/userlecture?user_id=12
 
