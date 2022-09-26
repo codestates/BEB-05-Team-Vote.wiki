@@ -951,7 +951,6 @@ Body
 |Parameter|Type|Description|Necessary|
 |---------|----|-----------|---------|
 |recipient|문자열|nft 받을 계정 주소|필수|
-|nft_price|숫자|nft 가격|필수|
 
 **Response**
 
