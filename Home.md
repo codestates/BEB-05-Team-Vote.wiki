@@ -1060,3 +1060,66 @@ Body
 
 2) 토큰 잔액이 부족할 경우
 상태코드 403과 "insufficient token balance" 메시지로 응답합니다.
+
+### 23. 유저가 수강신청한 강의 목록 가져오기
+
+**Request**
+
+GET /user/userclass
+
+Parameter
+
+|Parameter|Type|Description|Necessary|
+|---------|----|-----------|---------|
+|user_id|숫자|User 테이블 user_id|필수|
+
+ex) /user/userclass?user_id=9
+
+**Response**
+
+응답은 다음과 같습니다.
+
+```
+[
+    {
+        "id": 20,
+        "user_id": 9,
+        "lecture_id": 14,
+        "created_at": "2022-09-26T05:22:59.365Z",
+        "updated_at": "2022-09-26T05:22:59.366Z",
+        "lecture": {
+            "lecture_id": 14,
+            "user_id": 1,
+            "lecture_title": "Probabilistic Python: An Introduction to Bayesian Modeling with PyM || Chris Fonnesbeck",
+            "lecture_summary": "Bayesian statistical methods offer a powerful set of tools to tackle a wide variety of data science problems. In addition,",
+            "lecture_introduction": "else {\n      const walletState = window.klaytn.publicConfigStore.getState();\n      if (walletState.isUnlocked === false) {\n        setIsLoading(false);\n        window.klaytn.enable();\n        return notification['info']({\n          message: '지갑이 잠겨있습니다.',\n          description: '이 강의를 수강하시려면 먼저 지갑의 잠금을 해제해주세요.',\n        });\n      }",
+            "instructor_introduction": "else {\n      const walletState = window.klaytn.publicConfigStore.getState();\n      if (walletState.isUnlocked === false) {\n        setIsLoading(false);\n        window.klaytn.enable();\n        return notification['info']({\n          message: '지갑이 잠겨있습니다.',\n          description: '이 강의를 수강하시려면 먼저 지갑의 잠금을 해제해주세요.',\n        });\n      }",
+            "lecture_url": "https://youtu.be/woXdiyezCPA",
+            "lecture_image": "http://img.youtube.com/vi/woXdiyezCPA/maxresdefault.jpg",
+            "lecture_price": 0,
+            "created_at": "2022-09-23T07:11:47.554Z",
+            "updated_at": "2022-09-23T07:11:47.555Z"
+        }
+    },
+    {
+        "id": 10,
+        "user_id": 9,
+        "lecture_id": 6,
+        "created_at": "2022-09-22T08:04:56.390Z",
+        "updated_at": "2022-09-22T08:04:56.391Z",
+        "lecture": {
+            "lecture_id": 6,
+            "user_id": 6,
+            "lecture_title": "코딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!",
+            "lecture_summary": "게임만들기 자바스크립트~~",
+            "lecture_introduction": "딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!",
+            "instructor_introduction": "딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!딩으로 게임 만들기 1탄 | 자바스크립트 무료 강의 | 슈팅게임 같이 자바스크립트로 만들어 봐요!",
+            "lecture_url": "https://youtu.be/TJmvuyt6tT8",
+            "lecture_image": "https://i.ytimg.com/vi/TJmvuyt6tT8/mqdefault.jpg",
+            "lecture_price": 10,
+            "created_at": "2022-09-19T08:39:34.534Z",
+            "updated_at": "2022-09-19T08:39:34.535Z"
+        }
+    }
+]
+```
